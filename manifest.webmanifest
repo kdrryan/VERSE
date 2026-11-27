@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "VERSE — Your Lyrics, in Motion",
+  "short_name": "VERSE",
+  "description": "A personal lyrics library and scrolling lyric player.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101211",
+  "theme_color": "#101211",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
